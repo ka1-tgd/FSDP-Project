@@ -1,0 +1,252 @@
+
+/* =====================================
+   PLANS PAGE - IPHONE 16
+===================================== */
+
+.plans-page .home-scroll,
+.hub-page .home-scroll {
+    padding-top: 46px;
+    padding-bottom: 12px;
+}
+
+/* Plans introduction */
+
+.plans-learn-more {
+    display: block;
+    text-align: right;
+    color: #0a9ad6;
+    font-size: 13px;
+    margin: 5px 10px 22px;
+}
+
+.plans-intro {
+    margin: 0 10px 17px;
+}
+
+.plans-intro h2 {
+    font-size: 17px;
+    margin-bottom: 3px;
+}
+
+.plans-intro p {
+    font-size: 11px;
+    color: #666;
+}
+
+/* Net worth card */
+
+.net-worth-card {
+    margin: 0 10px 14px;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 14px;
+    box-shadow: 0 2px 3px #00000020;
+}
+
+.net-worth-card h3 {
+    font-size: 12px;
+    margin-bottom: 9px;
+}
+
+.net-worth-tabs {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 10px;
+}
+
+.net-worth-tabs button {
+    padding: 5px 11px;
+    border: 1px solid #222;
+    border-radius: 20px;
+    background: white;
+    font-size: 10px;
+    color: #111;
+}
+
+.net-worth-tabs button.active {
+    background: #d91f26;
+    border-color: #d91f26;
+    color: white;
+}
+
+.worth-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    margin: 9px 0;
+}
+
+.plans-link {
+    display: inline-block;
+    color: #0a9ad6;
+    font-size: 10px;
+    margin-top: 7px;
+}
+
+/* Plan feature cards */
+
+.plan-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin: 0 10px 15px;
+}
+
+.plan-card {
+    height: 125px;
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    padding: 11px;
+
+    border: 1px solid #ddd;
+    border-radius: 13px;
+    box-shadow: 0 2px 3px #00000020;
+
+    background: white;
+    color: #111;
+    text-decoration: none;
+}
+
+.plan-card h3 {
+    font-size: 11px;
+    margin-bottom: 7px;
+}
+
+.plan-card p {
+    font-size: 9px;
+    line-height: 1.4;
+    max-width: 90%;
+}
+
+.plan-card .plans-link {
+    margin-top: 8px;
+}
+
+.plan-arrow {
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    font-size: 23px;
+    color: #666;
+}
+
+.plan-illustration {
+    position: absolute;
+    right: 7px;
+    bottom: 5px;
+    font-size: 27px;
+}
+
+.plan-card:active {
+    transform: scale(0.98);
+}
+
+/* =====================================
+   GROUP FINANCE HUB - IPHONE 16
+===================================== */
+
+.hub-header {
+    height: 43px;
+
+    display: grid;
+    grid-template-columns: 35px 1fr 35px;
+    align-items: center;
+
+    padding: 0 10px;
+
+    background: white;
+    border-bottom: 1px solid #ddd;
+}
+
+.hub-header h2 {
+    text-align: center;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.hub-back {
+    color: #111;
+    font-size: 23px;
+    text-decoration: none;
+}
+
+/* Hub illustration */
+
+.hub-illustration {
+    height: 165px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 105px;
+}
+
+/* Hub feature buttons */
+
+.hub-features {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    padding: 0 28px 25px;
+}
+
+.hub-feature {
+    width: 100%;
+    min-height: 73px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 9px;
+
+    border: 1px solid #d9bfc3;
+    border-radius: 18px;
+
+    background: #fff0f2;
+    box-shadow: 0 2px 4px #00000030;
+
+    color: #111;
+    text-align: center;
+    cursor: pointer;
+}
+
+.hub-feature:active {
+    transform: scale(0.98);
+}
+
+.hub-feature-icon {
+    font-size: 21px;
+    line-height: 23px;
+    margin-bottom: 2px;
+}
+
+.hub-feature strong {
+    font-size: 13px;
+}
+
+.hub-feature > span:last-child {
+    font-size: 9px;
+    margin-top: 3px;
+}
+
+/* Small screen adjustments */
+
+@media (max-width: 380px) {
+    .plan-card {
+        padding: 9px;
+    }
+
+    .hub-features {
+        padding-left: 22px;
+        padding-right: 22px;
+    }
+}
