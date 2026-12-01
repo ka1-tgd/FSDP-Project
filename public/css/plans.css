@@ -3,8 +3,7 @@
    PLANS PAGE - IPHONE 16
 ===================================== */
 
-.plans-page .home-scroll,
-.hub-page .home-scroll {
+.plans-page .home-scroll {
     padding-top: 46px;
     padding-bottom: 12px;
 }
@@ -64,8 +63,8 @@
 }
 
 .net-worth-tabs button.active {
-    background: #d91f26;
-    border-color: #d91f26;
+    background: #ED1C24;
+    border-color: #ED1C24;
     color: white;
 }
 
@@ -146,9 +145,25 @@
     transform: scale(0.98);
 }
 
+
 /* =====================================
    GROUP FINANCE HUB - IPHONE 16
 ===================================== */
+
+/* Hub page scrolling */
+
+.hub-page .home-scroll {
+    padding-top: 0;
+    padding-bottom: 20px;
+}
+
+/* Hide bottom navigation only on Hub page */
+
+.hub-page .bottom-nav {
+    display: none;
+}
+
+/* Hub header */
 
 .hub-header {
     height: 43px;
@@ -175,10 +190,9 @@
     text-decoration: none;
 }
 
-/* Hub teamwork illustration */
+/* Hub illustration */
 
 .hub-illustration {
-    width: 100%;
     height: 165px;
 
     display: flex;
@@ -191,7 +205,6 @@
 .hub-illustration img {
     width: 230px;
     height: 165px;
-
     object-fit: contain;
     object-position: center;
 }
@@ -217,39 +230,51 @@
 
     padding: 9px;
 
-    border: 1px solid #d9bfc3;
+    border: 1px solid #F0D5D7;
     border-radius: 18px;
 
-    background: #fff0f2;
-    box-shadow: 0 2px 4px #00000030;
+    background: #FFF1F2;
+    box-shadow: 0 2px 4px #00000018;
 
-    color: #111;
+    color: #222;
     text-align: center;
     cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
 }
 
 .hub-feature:active {
+    background: #FFE5E7;
     transform: scale(0.98);
 }
+
+/* Feature icons */
 
 .hub-feature-icon {
     font-size: 21px;
     line-height: 23px;
     margin-bottom: 2px;
+    color: #ED1C24;
 }
+
+/* Feature titles */
 
 .hub-feature strong {
     font-size: 13px;
+    color: #222;
 }
+
+/* Feature descriptions */
 
 .hub-feature > span:last-child {
     font-size: 9px;
     margin-top: 3px;
+    color: #666;
 }
 
 /* Small screen adjustments */
 
 @media (max-width: 380px) {
+
     .plan-card {
         padding: 9px;
     }
@@ -258,4 +283,9 @@
         padding-left: 22px;
         padding-right: 22px;
     }
+
+    .hub-illustration img {
+        width: 205px;
+    }
+
 }
