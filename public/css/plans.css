@@ -268,7 +268,30 @@
 .hub-feature > span:last-child {
     font-size: 9px;
     margin-top: 3px;
-    color: #666;
+    color: hsl(0, 0%, 40%);
+}
+
+/* Plans page bottom navigation colours */
+
+/* Home - Black */
+.plans-page .bottom-nav .nav-item:first-child {
+    color: #222;
+}
+
+.plans-page .bottom-nav .nav-item:first-child img {
+    filter: grayscale(1) brightness(0);
+}
+
+/* Plan - OCBC Red */
+.plans-page .bottom-nav .nav-item:nth-child(2) {
+    color: #ED1C24;
+}
+
+.plans-page .bottom-nav .nav-item:nth-child(2) img {
+    filter: brightness(0) saturate(100%)
+            invert(13%) sepia(96%)
+            saturate(5720%) hue-rotate(353deg)
+            brightness(94%) contrast(103%);
 }
 
 /* Small screen adjustments */
